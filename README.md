@@ -4,7 +4,9 @@
 
 # The Cat Who Definitely Didn't
 
-An innocent-looking cat beside a shredded sofa. The caption says it all: those guilty eyes versus the evidence of the ruined cushion.
+An innocent-looking cat beside a shredded sofa. The image captures the classic
+"not my fault" moment: a sweet face on one side, and irrefutable cushion
+evidence on the other.
 
 ## How to run
 
@@ -12,10 +14,14 @@ An innocent-looking cat beside a shredded sofa. The caption says it all: those g
 python3 main.py
 ```
 
-The script reads `entry.jpg` from the current directory and copies it to the output path determined by `MAKEFUN_OUTPUT_DIR` (or defaults to `/output/entry.jpg` or `./entry-out.jpg`).
+The script respects `MAKEFUN_OUTPUT_DIR`; if unset it writes to
+`/output/entry.jpg` (when writable) or `./entry-out.jpg`.
 
-## Visual Strategy
+## Visual strategy
 
-The humor relies on the contrast between the cat's innocent, sleeping facial expression and the visible shredding of the sofa cushion. The cat's face appears completely unaware of the destruction, creating a comedic disconnect between appearance and reality.
-
-This project is licensed under the MIT License.
+The power of the image comes from the contrast between the cat's innocent,
+curious expression and the shredded cushion cushion evidence sprawled beside
+it.  By positioning the cat so its face is toward the viewer while the
+mess extends away, the photo tells a silent story: "not guilty" on the face,
+"guilty" in the ruins.  This juxtaposition is what makes the image both
+funny and unmistakable.
